@@ -101,3 +101,20 @@ details p, details ol, details ul { margin: 0.75rem 0 0; }
 footer { border-top: 1px solid var(--rule); margin-top: 4rem; padding: 1.5rem 0 2.5rem; }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; justify-content: space-between; }
 footer a { color: var(--muted); }
+
+/* The app's look (Arya, Dec 29; privacy page): icon blue with faint footprints, condensed heavy
+   headings, sun yellow, navy cards. Values from Tokens.Settings and Tokens.Palette. */
+html:has(.steps) { background: #1C46D2; }
+.steps {
+  --muted: rgba(255, 255, 255, 0.86);
+  --peach: #FFD03A;
+  background: #1C46D2 url(img/steps.svg);
+}
+.steps h1, .steps h2 { font-family: var(--sans); font-weight: 900; font-stretch: condensed; }
+.steps h1 { font-size: clamp(3rem, 12vw, 4.5rem); line-height: 1; }
+.steps .lead { font-weight: 600; max-width: none; }
+.steps .panel { background: #16193B; border-radius: 28px; padding: 1.5rem; margin-top: 1rem; }
+.steps .panel h2 { color: #FFD03A; font-size: 1.75rem; margin: 0 0 0.5rem; }
+.steps .panel > :last-child { margin-bottom: 0; }
+.steps .panel ul { padding-left: 1.25rem; }
+.steps footer { border: 0; margin-top: 0; }
